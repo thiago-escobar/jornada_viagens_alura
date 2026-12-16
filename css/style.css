@@ -1,3 +1,31 @@
+/*
+Background
+Botões
+Cores de texto
+*/
+@font-face {
+    font-family: "Montserrat";
+    src: url("./fonts/Montserrat-Regular.woff2") format("woff2");
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    --background-primary-color: #FFFFFF;
+    --background-secondary-color: #F5F5F5;
+    --background-tertiary-color: #000000;
+
+    --primary-color: #8f0101;
+    --secondary-color: #B81515;
+
+    --text-primary-color: #222222;
+    --text-secondary-color: #FFFFFF;
+
+    --titles-wheight: 700;
+    --text-wheight: 400;
+    --menu-text-wheight: 500;
+}
+
 /* CSS RESET SIMPLES */
 body, img, h1, p, fieldset, legend, input, select, textarea, button {
   margin: 0;
