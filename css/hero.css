@@ -1,0 +1,42 @@
+.hero-img {
+  height: 400px;
+  width: 100%;
+  background-image: url("../img/hero_mobile.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.hero h2 {
+  padding: 88px 24px;
+  margin: 0px;
+  font-weight: var(--text-wheight);
+  font-size: 20px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .hero-img {
+    height: 620px;
+    background-image: url("../img/hero_tablet.jpg");
+  }
+  .hero h2 {
+    padding: 88px 60px;
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-img {
+    height: 620px;
+    background-image: url("../img/hero_desktop.jpg");
+  }
+  .hero h2 {
+    padding: 88px 124px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .hero h2 {
+    padding: 88px 160px;
+  }
+}
